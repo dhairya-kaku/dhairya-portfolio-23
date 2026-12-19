@@ -1,0 +1,35 @@
+# robots.txt for https://dhairya-portfolio-23.vercel.app/
+User-agent: *
+Allow: /
+
+# Search & AI Answer Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# AI Model Crawlers — currently allowed for maximum public portfolio visibility.
+# Change Allow to Disallow below if you prefer to opt out of AI training.
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://dhairya-portfolio-23.vercel.app/sitemap.xml

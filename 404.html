@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#DFF3FF" />
+    <title>404 — Page Not Found | Dhairya Sanghvi</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+        color: #16587b;
+      }
+      * { box-sizing: border-box; }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(circle at top left, rgba(223, 243, 255, 0.95), transparent 42%),
+          linear-gradient(145deg, #ffffff 20%, #dff3ff 100%);
+      }
+      main {
+        width: min(680px, 100%);
+        text-align: center;
+        border: 1px solid rgba(22, 88, 123, 0.16);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 24px 60px rgba(22, 88, 123, 0.14);
+        padding: clamp(32px, 8vw, 72px) 24px;
+      }
+      .logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        margin: 0 auto 18px;
+        display: block;
+        object-fit: cover;
+      }
+      .code {
+        display: inline-block;
+        margin-bottom: 12px;
+        padding: 4px 12px;
+        border-radius: 9999px;
+        background: rgba(223, 243, 255, 0.72);
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(4.5rem, 18vw, 8rem);
+        font-weight: 800;
+        line-height: 0.9;
+        letter-spacing: -0.06em;
+      }
+      h2 {
+        margin: 22px 0 12px;
+        font-size: clamp(1.4rem, 5vw, 2.1rem);
+      }
+      p {
+        max-width: 500px;
+        margin: 0 auto 28px;
+        color: rgba(22, 88, 123, 0.82);
+        line-height: 1.7;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        border: 1.5px solid #16587b;
+        border-radius: 9999px;
+        padding: 10px 22px;
+        background: #16587b;
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 180ms ease;
+      }
+      a.secondary {
+        background: #ffffff;
+        color: #16587b;
+      }
+      a:hover, a:focus-visible {
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img class="logo" src="/icon-192.png" alt="DS Portfolio Logo" width="56" height="56" />
+      <span class="code">ERROR / 404</span>
+      <h1>404</h1>
+      <h2>Page not found</h2>
+      <p>The page may have moved, or the address may be incorrect. Return to the homepage or explore the portfolio sections.</p>
+      <div class="actions">
+        <a href="/">Back to Home</a>
+        <a class="secondary" href="/projects">View Projects</a>
+        <a class="secondary" href="/contact">Contact</a>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+# Dhairya Sanghvi — Official Portfolio
+
+> Official portfolio of Dhairya Sanghvi, a B.Voc IT (Semester 1) student pursuing Cyber Security at JVIMS Jamnagar (Gujarat Technological University), Gujarat, India, focused on Linux, Cyber Security, Web Designing, and Communication, and creator of TraceCyber.
+
+## Canonical Website
+- Portfolio URL: https://dhairya-portfolio-23.vercel.app/
+- About: https://dhairya-portfolio-23.vercel.app/about
+- Education: https://dhairya-portfolio-23.vercel.app/education
+- Projects: https://dhairya-portfolio-23.vercel.app/projects
+- Certificates: https://dhairya-portfolio-23.vercel.app/certificates
+- Contact: https://dhairya-portfolio-23.vercel.app/contact
+- Sitemap: https://dhairya-portfolio-23.vercel.app/sitemap.xml
+- Extended AI source: https://dhairya-portfolio-23.vercel.app/llms-full.txt
+
+## Core Focus Areas
+- **Linux & CLI Fundamentals:** Command-line navigation, file permissions, processes, packages, and shell basics.
+- **Cyber Security Foundations:** Threat awareness, network fundamentals, digital hygiene, and web security headers.
+- **Web Designing:** Semantic HTML, responsive layouts, accessibility, typography, and technical SEO.
+- **Communication:** Technical writing, documentation, presentations, and collaboration.
+
+## Featured Project
+- **TraceCyber:** https://tracecyber.vercel.app/ — Cyber Security web application built by Dhairya Sanghvi focused on security awareness and digital safety.
+
+## Verified Certificates & Workshops
+- **One Day Workshop on Artificial Intelligence** (19 September 2026) — Soft Spark Tech Studios in association with Eonis AI Labs (Certificate No. SSTS-AI-2026-0027).
+- **EXIM Conclave 2026 — Conducted at Jamnagar** (24 October 2026) — Ahmedabad Management Association (AMA) & GoG-AMA Centre for International Trade, Government of Gujarat (Certification ID: AMA/GoG/2026/2262).
+
+## Official Profiles
+- GitHub: https://github.com/dhairya-kaku
+- LinkedIn: https://www.linkedin.com/in/dhairya-sanghvi-ab1aa63b0/
+- Instagram: https://www.instagram.com/____.dhairya.23/
