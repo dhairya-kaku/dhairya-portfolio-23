@@ -52,6 +52,27 @@ body {
   overflow-x: hidden;
 }
 
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.65s var(--ease),
+    transform 0.65s var(--ease);
+}
+
+.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -640,6 +661,7 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top center;
 }
 
 .portrait-tall {
@@ -1379,8 +1401,9 @@ details.faq-item p {
 
 .footer-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem 1.15rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
 }
 
 .footer-links a {
@@ -1402,3 +1425,185 @@ details.faq-item p {
     scroll-behavior: auto !important;
   }
 }
+
+/* Added: Banner Showcase, Contact Portrait, Brand Assets Grid & Footer Mark */
+.banner-showcase {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.banner-frame {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fdfbf7;
+  box-shadow: var(--shadow-soft);
+}
+
+.banner-frame picture,
+.banner-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.contact-hero-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 760px) {
+  .contact-hero-grid {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+.portrait-mini-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--sky-soft);
+  box-shadow: var(--shadow-soft);
+  flex-shrink: 0;
+}
+
+.portrait-mini-card .portrait-sq {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+}
+
+.portrait-mini-meta strong {
+  display: block;
+  font-family: "Syne", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+.portrait-mini-meta span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.media-showcase-grid {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 1.15rem;
+}
+
+@media (min-width: 760px) {
+  .media-showcase-grid {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+.media-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--sky-tint);
+}
+
+.media-frame-square {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--sky-soft);
+}
+
+.media-frame-square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.media-frame-wide {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-frame-wide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.asset-icons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.asset-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.85rem 0.65rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  text-align: center;
+}
+
+.asset-tile img {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  background: #000000;
+}
+
+.asset-tile .mono {
+  font-size: 0.72rem;
+  color: var(--venice);
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.asset-tile small {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.m-0 { margin: 0; }
+.text-center { text-align: center; }
+.portrait-mini-loc { font-size: 0.75rem; margin-top: 0.2rem; }

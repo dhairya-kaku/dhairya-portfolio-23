@@ -32,6 +32,11 @@
       "source": "/contact.html",
       "destination": "/contact",
       "permanent": true
+    },
+    {
+      "source": "/Favicon.png",
+      "destination": "/favicon.png",
+      "permanent": true
     }
   ],
   "rewrites": [

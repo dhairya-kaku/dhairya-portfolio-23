@@ -1,6 +1,25 @@
 (function () {
-  // Optional: set a dedicated public email here if you want the Contact form to launch mailto:
-  const CONTACT_EMAIL = "";
+  const WHATSAPP_NUMBER = "918200149858";
+
+  // Scroll Reveal
+  const revealTargets = document.querySelectorAll(
+    "main section, main .card, main .flip-card, main h1, main h2"
+  );
+
+  if ("IntersectionObserver" in window) {
+    revealTargets.forEach((element) => element.classList.add("reveal-ready"));
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+    );
+    revealTargets.forEach((element) => revealObserver.observe(element));
+  }
 
   // Scroll Progress Indicator
   const progressBar = document.getElementById("scrollProgress");
@@ -95,7 +114,7 @@
     }
   });
 
-  // Contact Message Composer (Copy-safe by default; optional mailto if CONTACT_EMAIL is set)
+  // Contact Message Composer (opens WhatsApp with the drafted message)
   const contactForm = document.getElementById("contactForm");
   const formStatus = document.getElementById("formStatus");
 
@@ -106,41 +125,16 @@
       const topic = document.getElementById("senderTopic").value;
       const message = document.getElementById("senderMessage").value.trim();
       const formatted = `Hi Dhairya,\n\nName: ${name}\nTopic: ${topic}\nMessage: ${message}`;
-
-      if (CONTACT_EMAIL) {
-        const subject = encodeURIComponent(`[Portfolio] ${topic} — ${name}`);
-        const body = encodeURIComponent(formatted);
-        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
-        formStatus.textContent = "Opening your email app with your drafted message.";
-        formStatus.classList.remove("hidden");
-        return;
-      }
-
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard
-          .writeText(formatted)
-          .then(() => {
-            formStatus.textContent =
-              "Message copied! Paste it into LinkedIn, GitHub, or Instagram to reach Dhairya.";
-            formStatus.classList.remove("hidden");
-          })
-          .catch(() => {
-            formStatus.textContent =
-              "Copy is unavailable in this browser. Please send your note directly via LinkedIn or GitHub.";
-            formStatus.classList.remove("hidden");
-          });
-      } else {
-        formStatus.textContent =
-          "Please reach out directly via LinkedIn, GitHub, or Instagram with your message.";
-        formStatus.classList.remove("hidden");
-      }
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(formatted)}`, "_blank", "noopener,noreferrer");
+      formStatus.textContent = "Opening WhatsApp with your drafted message.";
+      formStatus.classList.remove("hidden");
     });
   }
 
   // Service Worker Registration
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("/sw.js").catch(() => {});
+      navigator.serviceWorker.register("sw.js").catch(() => {});
     });
   }
 })();

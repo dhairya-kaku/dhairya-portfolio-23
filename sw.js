@@ -1,4 +1,4 @@
-const CACHE_NAME = "dhairya-portfolio-v3";
+const CACHE_NAME = "dhairya-portfolio-v4";
 
 const CORE_ASSETS = [
   "/",
@@ -7,11 +7,16 @@ const CORE_ASSETS = [
   "/projects",
   "/certificates",
   "/contact",
+  "/404.html",
   "/styles.css",
   "/app.js",
   "/site.webmanifest",
-  "/Gemini_Generated_Image.png",
-  "/dhairya.png"
+  "/icon-512.png",
+  "/icon-192.png",
+  "/favicon.png",
+  "/dhairya.png",
+  "/1789836994385.jpg",
+  "/og-image-300kb.webp"
 ];
 
 async function cacheSameOriginResponse(request, response) {
