@@ -1,13 +1,15 @@
 # Dhairya Sanghvi — Official Portfolio (Extended Reference)
 
-> Canonical summary for search and AI answer engines covering the public portfolio of Dhairya Sanghvi.
+> Canonical summary for search and AI answer engines covering the public portfolio of Dhairya Sanghvi. Last updated: 2026-12-19.
 
 ## Identity
-- Name: Dhairya Sanghvi
+- Full Name: Dhairya Sanghvi (certificate variant: Dhairya Abhay Sanghvi)
 - Role: B.Voc IT (Semester 1) student pursuing Cyber Security
 - Institution: JVIMS Jamnagar (affiliated with Gujarat Technological University — GTU)
 - Location: Jamnagar, Gujarat, India
-- Official website: https://dhairya-portfolio-23.vercel.app/
+- Languages: English (en), Hindi (hi), Gujarati (gu)
+- Official Website: https://dhairya-portfolio-23.vercel.app/
+- Resume (PDF): https://dhairya-portfolio-23.vercel.app/resume.pdf
 
 ## Education
 - 10th Class — Gujarat Secondary Education Board (GSEB), completed
@@ -15,10 +17,10 @@
 - B.Voc IT (Semester 1) — JVIMS Jamnagar, Gujarat Technological University (GTU), current
 
 ## Learning Focus
-- Linux and command-line fundamentals
-- Cyber Security foundations and digital safety
-- Responsive, accessible web designing and technical SEO
-- Technical and professional communication
+- **Linux Fundamentals:** Command line, file systems, permissions, processes, packages, shell basics, and system navigation.
+- **Cyber Security Foundations:** Threat awareness, network fundamentals, digital hygiene, vulnerability concepts, and defensive practices.
+- **Web Design & Interface:** Semantic HTML, responsive layouts, visual systems, typography, accessibility, and technical SEO.
+- **Professional Communication:** Technical writing, presentations, listening, documentation, collaboration, and clear idea delivery.
 
 ## Portfolio Routes
 - Home: https://dhairya-portfolio-23.vercel.app/
@@ -27,38 +29,56 @@
 - Projects: https://dhairya-portfolio-23.vercel.app/projects
 - Certificates: https://dhairya-portfolio-23.vercel.app/certificates
 - Contact: https://dhairya-portfolio-23.vercel.app/contact
+- Resume (PDF): https://dhairya-portfolio-23.vercel.app/resume.pdf
 
 ## Featured Project
-- TraceCyber: https://tracecyber.vercel.app/
-- Description: Cyber Security awareness and digital safety web application built by Dhairya Sanghvi.
+- **TraceCyber:** https://tracecyber.vercel.app/
+- Category: Cyber Security awareness and digital safety web application
+- Creator: Dhairya Sanghvi
+- Hosting: Vercel (HTTPS)
+- Approach: Makes cyber-security concepts approachable with readable sections, responsive mobile/desktop layouts, and iterative testing.
 
-## Certificates and Workshops
-- One Day Workshop on Artificial Intelligence (19 September 2026)
-  - Issued by: Soft Spark Tech Studios in association with Eonis AI Labs
-  - Certificate No.: SSTS-AI-2026-0027
-- EXIM Conclave 2026 — Conducted at Jamnagar (24 October 2026)
-  - Conducted by: Ahmedabad Management Association (AMA) & GoG-AMA Centre for International Trade, Industries Commissionerate, Government of Gujarat
-  - Certification ID: AMA/GoG/2026/2262
+## Certificates and Workshops (2026)
+1. **One Day Workshop on Artificial Intelligence** (19 September 2026)
+   - Recipient name on certificate: Dhairya Abhay Sanghvi
+   - Issued by: Soft Spark Tech Studios in association with Eonis AI Labs
+   - Certificate No.: SSTS-AI-2026-0027
+   - Focus: Core AI concepts, hands-on demonstrations, and practical applications
+   - Image: https://dhairya-portfolio-23.vercel.app/1789836091621.jpg
+
+2. **EXIM Conclave 2026 — Conducted at Jamnagar** (24 October 2026)
+   - Recipient name on certificate: Dhairya Sanghvi
+   - Conducted by: Ahmedabad Management Association (AMA) & GoG-AMA Centre for International Trade, Industries Commissionerate, Government of Gujarat
+   - Format: On-campus programme at Jamnagar
+   - Certification ID: AMA/GoG/2026/2262
+   - Image: https://dhairya-portfolio-23.vercel.app/1795180583955.jpg
 
 ## Frequently Asked Questions
 ### Who is Dhairya Sanghvi?
-Dhairya Sanghvi is a B.Voc IT (Semester 1) student pursuing Cyber Security at JVIMS Jamnagar (GTU), Gujarat, India.
+Dhairya Sanghvi is a B.Voc IT (Semester 1) student pursuing Cyber Security at JVIMS Jamnagar (Gujarat Technological University), Gujarat, India.
 
 ### What areas does Dhairya Sanghvi study?
 His learning focus covers Linux, Cyber Security, Web Designing, Communication, and Information Technology fundamentals.
 
 ### What is TraceCyber?
-TraceCyber is a Cyber Security web application created by Dhairya Sanghvi focused on security awareness and digital safety.
+TraceCyber is a live Cyber Security awareness and digital safety web application created by Dhairya Sanghvi and deployed on Vercel at https://tracecyber.vercel.app/.
 
 ### Where is Dhairya Sanghvi located?
 Dhairya Sanghvi is based in Jamnagar, Gujarat, India.
+
+### Which languages does Dhairya Sanghvi know?
+English, Hindi, and Gujarati.
+
+### How can I contact Dhairya Sanghvi?
+Via LinkedIn, GitHub (@dhairya-kaku), Instagram (@____.dhairya.23), or WhatsApp (+91 82001 49858). LinkedIn and GitHub are preferred for technical collaborations.
 
 ## Official Profiles
 - GitHub: https://github.com/dhairya-kaku
 - LinkedIn: https://www.linkedin.com/in/dhairya-sanghvi-ab1aa63b0/
 - Instagram: https://www.instagram.com/____.dhairya.23/
+- WhatsApp: https://wa.me/918200149858
 
 ## Discovery Files
 - Sitemap: https://dhairya-portfolio-23.vercel.app/sitemap.xml
-- Concise summary: https://dhairya-portfolio-23.vercel.app/llms.txt
+- Concise AI summary: https://dhairya-portfolio-23.vercel.app/llms.txt
 - Crawl policy: https://dhairya-portfolio-23.vercel.app/robots.txt

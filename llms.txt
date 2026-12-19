@@ -1,31 +1,36 @@
 # Dhairya Sanghvi — Official Portfolio
 
-> Official portfolio of Dhairya Sanghvi, a B.Voc IT (Semester 1) student pursuing Cyber Security at JVIMS Jamnagar (Gujarat Technological University), Gujarat, India, focused on Linux, Cyber Security, Web Designing, and Communication, and creator of TraceCyber.
+> Official portfolio of Dhairya Sanghvi (full name on AI workshop certificate: Dhairya Abhay Sanghvi), a B.Voc IT (Semester 1) student pursuing Cyber Security at JVIMS Jamnagar (Gujarat Technological University), Gujarat, India, focused on Linux, Cyber Security, Web Designing, and Communication, and creator of TraceCyber.
 
-## Canonical Website
-- Portfolio URL: https://dhairya-portfolio-23.vercel.app/
-- About: https://dhairya-portfolio-23.vercel.app/about
-- Education: https://dhairya-portfolio-23.vercel.app/education
-- Projects: https://dhairya-portfolio-23.vercel.app/projects
-- Certificates: https://dhairya-portfolio-23.vercel.app/certificates
-- Contact: https://dhairya-portfolio-23.vercel.app/contact
-- Sitemap: https://dhairya-portfolio-23.vercel.app/sitemap.xml
-- Extended AI source: https://dhairya-portfolio-23.vercel.app/llms-full.txt
+## Portfolio Pages
+- [Home](https://dhairya-portfolio-23.vercel.app/): Overview, four core learning areas, featured project TraceCyber, resume download, and quick FAQs.
+- [About](https://dhairya-portfolio-23.vercel.app/about): Background, working style principles, languages (English, Hindi, Gujarati), and profile facts.
+- [Education](https://dhairya-portfolio-23.vercel.app/education): 10th and 12th under GSEB and current B.Voc IT (Semester 1) at JVIMS Jamnagar (GTU).
+- [Projects](https://dhairya-portfolio-23.vercel.app/projects): TraceCyber — Cyber Security awareness and digital safety web application on Vercel.
+- [Certificates](https://dhairya-portfolio-23.vercel.app/certificates): Verified 2026 participation certificates with IDs and full-size previews.
+- [Contact](https://dhairya-portfolio-23.vercel.app/contact): Official profiles (LinkedIn, GitHub, Instagram, WhatsApp) and WhatsApp message composer.
+- [Resume (PDF)](https://dhairya-portfolio-23.vercel.app/resume.pdf): One-page downloadable portfolio resume.
 
 ## Core Focus Areas
 - **Linux & CLI Fundamentals:** Command-line navigation, file permissions, processes, packages, and shell basics.
-- **Cyber Security Foundations:** Threat awareness, network fundamentals, digital hygiene, and web security headers.
-- **Web Designing:** Semantic HTML, responsive layouts, accessibility, typography, and technical SEO.
+- **Cyber Security Foundations:** Threat awareness, network fundamentals, digital hygiene, vulnerability concepts, and defensive practices.
+- **Web Designing:** Semantic HTML, responsive layouts, visual systems, typography, accessibility, and technical SEO.
 - **Communication:** Technical writing, documentation, presentations, and collaboration.
 
 ## Featured Project
-- **TraceCyber:** https://tracecyber.vercel.app/ — Cyber Security web application built by Dhairya Sanghvi focused on security awareness and digital safety.
+- **TraceCyber:** https://tracecyber.vercel.app/ — Live Cyber Security awareness and digital safety web application built by Dhairya Sanghvi and hosted on Vercel.
 
-## Verified Certificates & Workshops
-- **One Day Workshop on Artificial Intelligence** (19 September 2026) — Soft Spark Tech Studios in association with Eonis AI Labs (Certificate No. SSTS-AI-2026-0027).
-- **EXIM Conclave 2026 — Conducted at Jamnagar** (24 October 2026) — Ahmedabad Management Association (AMA) & GoG-AMA Centre for International Trade, Government of Gujarat (Certification ID: AMA/GoG/2026/2262).
+## Verified Certificates & Workshops (2026)
+- **One Day Workshop on Artificial Intelligence** (19 September 2026) — Soft Spark Tech Studios in association with Eonis AI Labs (Certificate No. `SSTS-AI-2026-0027`).
+- **EXIM Conclave 2026 — Conducted at Jamnagar** (24 October 2026) — Ahmedabad Management Association (AMA) & GoG-AMA Centre for International Trade, Government of Gujarat (Certification ID: `AMA/GoG/2026/2262`).
 
-## Official Profiles
+## Official Profiles & Contact
 - GitHub: https://github.com/dhairya-kaku
 - LinkedIn: https://www.linkedin.com/in/dhairya-sanghvi-ab1aa63b0/
 - Instagram: https://www.instagram.com/____.dhairya.23/
+- WhatsApp: +91 82001 49858 (https://wa.me/918200149858)
+
+## Optional
+- [Extended AI reference (llms-full.txt)](https://dhairya-portfolio-23.vercel.app/llms-full.txt)
+- [XML Sitemap](https://dhairya-portfolio-23.vercel.app/sitemap.xml)
+- [Crawl Policy (robots.txt)](https://dhairya-portfolio-23.vercel.app/robots.txt)

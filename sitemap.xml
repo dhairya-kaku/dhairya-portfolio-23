@@ -9,6 +9,7 @@
     <image:image>
       <image:loc>https://dhairya-portfolio-23.vercel.app/og-image-400kb.png</image:loc>
       <image:title>Dhairya Sanghvi — Web Developer &amp; Cyber Security Pursuer Banner</image:title>
+      <image:caption>Official portfolio banner for Dhairya Sanghvi from Jamnagar, Gujarat, India</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dhairya-portfolio-23.vercel.app/og-image-300kb.webp</image:loc>
@@ -17,7 +18,7 @@
     <image:image>
       <image:loc>https://dhairya-portfolio-23.vercel.app/dhairya.png</image:loc>
       <image:title>Dhairya Sanghvi — B.Voc IT &amp; Cyber Security Portfolio</image:title>
-      <image:caption>Portrait of Dhairya Sanghvi, B.Voc IT (Semester 1) student</image:caption>
+      <image:caption>Portrait of Dhairya Sanghvi, B.Voc IT (Semester 1) student at JVIMS Jamnagar</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dhairya-portfolio-23.vercel.app/icon-512.png</image:loc>
@@ -55,21 +56,13 @@
       <image:loc>https://dhairya-portfolio-23.vercel.app/og-image-300kb.webp</image:loc>
       <image:title>Dhairya Sanghvi Portfolio Share Banner (WebP)</image:title>
     </image:image>
-    <image:image>
-      <image:loc>https://dhairya-portfolio-23.vercel.app/192.png</image:loc>
-      <image:title>DS Portfolio Square Logo (192 Variant)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dhairya-portfolio-23.vercel.app/512.png</image:loc>
-      <image:title>DS Portfolio Square Logo (512 Variant)</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://dhairya-portfolio-23.vercel.app/education</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image>
       <image:loc>https://dhairya-portfolio-23.vercel.app/og-image-400kb.png</image:loc>
-      <image:title>Education — Dhairya Sanghvi</image:title>
+      <image:title>Education — Dhairya Sanghvi (B.Voc IT, JVIMS Jamnagar, GTU)</image:title>
     </image:image>
   </url>
   <url>
@@ -109,5 +102,9 @@
       <image:loc>https://dhairya-portfolio-23.vercel.app/og-image-400kb.png</image:loc>
       <image:title>Contact Dhairya Sanghvi</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://dhairya-portfolio-23.vercel.app/resume.pdf</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
